@@ -1,0 +1,19 @@
+body{
+    margin-left: 20px;
+    margin-right: 20px;
+
+}
+
+.chat{
+    color:white;
+    background-color: #567756;
+    padding: 10px;
+    border-radius: 16px;
+    display:inline-block;
+}
+.message{
+    color: #777;
+    background: yellow;
+    padding: 4px 12px;
+    border-radius: 16px;
+}
